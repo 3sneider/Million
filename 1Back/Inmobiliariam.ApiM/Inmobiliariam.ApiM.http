@@ -1,0 +1,6 @@
+@Inmobiliariam.ApiM_HostAddress = http://localhost:5124
+
+GET {{Inmobiliariam.ApiM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
